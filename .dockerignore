@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
+.ipynb_checkpoints/
+*.png
+*.zip
+*.rar
+test_writer.py
